@@ -12,6 +12,8 @@ source = root.parent / 'Civ6 modding' / '黎明之剑-素材' / '索林巨树' /
 bpy.ops.wm.read_factory_settings(use_empty=True)
 bpy.ops.import_scene.gltf(filepath=str(source))
 scene = bpy.context.scene
+# The factory view transform (AgX) washes the leaves out; Standard with dim lights keeps the texture green.
+scene.view_settings.view_transform = 'Standard'
 tree, = (obj for obj in scene.objects if obj.type == 'MESH')
 corners = [tree.matrix_world @ Vector(corner) for corner in tree.bound_box]
 low = Vector([min(v[i] for v in corners) for i in range(3)])
@@ -32,11 +34,11 @@ for offset, power in [((1, -2, 3), 1100), ((-2, 1, 2), 750)]:
     bpy.ops.object.light_add(type='AREA', location=center + Vector(offset) * size)
     light = bpy.context.object
     light.rotation_euler = (center - light.location).to_track_quat('-Z', 'Y').to_euler()
-    light.data.energy = power * size * size
+    light.data.energy = power * size * size * 0.3
     light.data.size = size * 4
 
 scene.render.engine = 'CYCLES'
-scene.cycles.samples = 20
+scene.cycles.samples = 64
 scene.cycles.use_denoising = True
 scene.render.film_transparent = True
 scene.render.resolution_x = scene.render.resolution_y = 512
