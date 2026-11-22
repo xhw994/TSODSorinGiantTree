@@ -16,7 +16,7 @@ The wonder owner's units within two tiles of the Great Tree gain +20 healing per
 [hr][/hr]
 [h1]Development Build and Compatibility[/h1]
 Tested with the Gathering Storm ruleset. Start a new game. The mod works on its own and supports English and Simplified Chinese.
-This build includes a custom icon, a finished tree, a supported sapling for the construction phase, and a completion camera track adapted from Stonehenge. The finished tree has been verified in-game. The city-specific Food bonus, Appeal bonus, and healing effect still need in-game verification.
+This build includes a custom icon, a finished tree, a supported sapling for the construction phase, and a completion camera track adapted from Stonehenge. The finished tree has been verified in-game.
 If you find an issue, please include your mod list, Database.log, and Modding.log.
 
 [h1]Credits[/h1]
