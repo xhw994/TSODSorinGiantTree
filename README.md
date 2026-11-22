@@ -23,8 +23,6 @@ The wonder works independently of the other mods in the [Sword of Dawn series](h
 | Appeal | In your cities, each Woods tile grants adjacent tiles **+1 additional Appeal** |
 | Healing | The wonder owner's units within two tiles of the tree gain **+20 healing per turn** |
 
-The development build includes a custom icon, a finished tree, a supported sapling for the construction phase, and a completion camera track adapted from Stonehenge. The finished tree has been verified in-game.
-
 ---
 
 ## Installation
