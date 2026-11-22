@@ -136,5 +136,18 @@
   <File>Platforms/Windows/Audio/Polish/376955421.wem</File>
   <File>Platforms/Windows/Audio/Russian/376955421.wem</File>
   <File>Platforms/Windows/Audio/Spanish(Spain)/376955421.wem</File>
+  <File>Platforms/MacOS/Audio/TsoDSTBanks.ini</File>
+  <File>Platforms/MacOS/Audio/TsoDST_Speech.bnk</File>
+  <File>Platforms/MacOS/Audio/Chinese(PRC)/376955421.wem</File>
+  <File>Platforms/MacOS/Audio/Chinese(Taiwan)/376955421.wem</File>
+  <File>Platforms/MacOS/Audio/English(US)/376955421.wem</File>
+  <File>Platforms/MacOS/Audio/French(France)/376955421.wem</File>
+  <File>Platforms/MacOS/Audio/German/376955421.wem</File>
+  <File>Platforms/MacOS/Audio/Italian/376955421.wem</File>
+  <File>Platforms/MacOS/Audio/Japanese/376955421.wem</File>
+  <File>Platforms/MacOS/Audio/Korean/376955421.wem</File>
+  <File>Platforms/MacOS/Audio/Polish/376955421.wem</File>
+  <File>Platforms/MacOS/Audio/Russian/376955421.wem</File>
+  <File>Platforms/MacOS/Audio/Spanish(Spain)/376955421.wem</File>
  </Files>
 </Mod>
