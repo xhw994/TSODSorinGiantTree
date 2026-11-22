@@ -1,0 +1,6 @@
+# Build intermediates, experiments and local notes stay out of the repository
+/.sorin-build/
+/docs/
+__pycache__/
+*.blend1
+/ArtSource/cooker.log

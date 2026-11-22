@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Default" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Name>TSODSorinGiantTree</Name><Guid>286fcfa0-3cbe-4b1b-a917-66e252b6e986</Guid><ProjectGuid>ffcaada3-3d42-48b1-b650-fbe760068c2f</ProjectGuid>
+    <ModVersion>1</ModVersion><Teaser>Sorin Giant Tree art</Teaser><Description>Sorin Giant Tree art</Description>
+    <Authors>Brus Gwyn Fuchkyo</Authors><AffectsSavedGames>true</AffectsSavedGames>
+    <SupportsSinglePlayer>true</SupportsSinglePlayer><SupportsMultiplayer>false</SupportsMultiplayer><SupportsHotSeat>false</SupportsHotSeat>
+    <CompatibleVersions>2.0</CompatibleVersions>
+    <InGameActionData><![CDATA[<InGameActions>
+  <UpdateArt id="SorinWonderArt"><Properties><LoadOrder>100</LoadOrder></Properties><File>(Mod Art Dependency File)</File></UpdateArt>
+</InGameActions>]]></InGameActionData>
+    <FrontEndActionData><![CDATA[<FrontEndActions />]]></FrontEndActionData>
+    <AssociationData><![CDATA[<Associations />]]></AssociationData>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include="TSODSorinGiantTree.Art.xml" />
+    <None Include="ArtDefs\*.artdef" />
+    <None Include="XLPs\*.xlp" />
+    <None Include="Assets\*.ast" />
+  </ItemGroup>
+  <Import Project="$(MSBuildLocalExtensionPath)Civ6.targets" />
+</Project>

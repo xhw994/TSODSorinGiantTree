@@ -1,0 +1,143 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Mod id="286fcfa0-3cbe-4b1b-a917-66e252b6e986" version="1">
+ <Properties>
+  <Name>LOC_SORIN_MOD_NAME</Name>
+  <Teaser>LOC_SORIN_MOD_TEASER</Teaser>
+  <Description>LOC_SORIN_MOD_DESCRIPTION</Description>
+  <Authors>Brus Gwyn Fuchkyo</Authors>
+  <CompatibleVersions>1.2,2.0</CompatibleVersions>
+  <AffectsSavedGames>1</AffectsSavedGames>
+ </Properties>
+ <LocalizedText>
+  <Text id="LOC_SORIN_MOD_NAME">
+   <en_US>[The Sword of Dawn (TSOD)] Sorin Giant Tree Wonder</en_US>
+   <zh_Hans_CN>《黎明之剑》索林巨树奇观</zh_Hans_CN>
+  </Text>
+  <Text id="LOC_SORIN_MOD_TEASER">
+   <en_US>New World Wonder - Sorin Giant Tree from The Sword of Dawn.</en_US>
+   <zh_Hans_CN>新世界奇观——来自《黎明之剑》的索林巨树。</zh_Hans_CN>
+  </Text>
+  <Text id="LOC_SORIN_MOD_DESCRIPTION">
+   <en_US>Adds Sorin Giant Tree as a standalone world wonder. Woods yield extra Food in its city and raise the Appeal of adjacent tiles across your empire. The tree heals nearby friendly units.</en_US>
+   <zh_Hans_CN>添加独立世界奇观索林巨树。巨树所在城市的树林增加食物，己方城市的树林提高相邻单元格的魅力，巨树为附近的己方单位恢复生命值。</zh_Hans_CN>
+  </Text>
+ </LocalizedText>
+ <FrontEndActions>
+  <UpdateText id="SorinFrontText">
+   <Properties>
+    <LoadOrder>100</LoadOrder>
+   </Properties>
+   <File>Texts/en_US/TsoDST_BuildingTexts.sql</File>
+   <File>Texts/zh_Hans_CN/TsoDST_BuildingTexts.sql</File>
+  </UpdateText>
+  <ImportFiles id="SorinFrontEndActionsIconTextures">
+   <Properties>
+    <LoadOrder>99</LoadOrder>
+   </Properties>
+   <File>Textures/ICON_BUILDING_SORIN_GREAT_TREE_32.dds</File>
+   <File>Textures/ICON_BUILDING_SORIN_GREAT_TREE_38.dds</File>
+   <File>Textures/ICON_BUILDING_SORIN_GREAT_TREE_50.dds</File>
+   <File>Textures/ICON_BUILDING_SORIN_GREAT_TREE_64.dds</File>
+   <File>Textures/ICON_BUILDING_SORIN_GREAT_TREE_128.dds</File>
+   <File>Textures/ICON_BUILDING_SORIN_GREAT_TREE_256.dds</File>
+   <File>Textures/ICON_BUILDING_SORIN_GREAT_TREE_FOW_38.dds</File>
+  </ImportFiles>
+  <UpdateIcons id="SorinFrontIcons">
+   <Properties>
+    <LoadOrder>100</LoadOrder>
+   </Properties>
+   <File>Icons/TsoDST_BuildingIcons.sql</File>
+  </UpdateIcons>
+ </FrontEndActions>
+ <InGameActions>
+  <UpdateDatabase id="SorinGameplay">
+   <Properties>
+    <LoadOrder>100</LoadOrder>
+   </Properties>
+   <File>Core/TsoDST_Buildings.sql</File>
+  </UpdateDatabase>
+  <UpdateText id="SorinText">
+   <Properties>
+    <LoadOrder>100</LoadOrder>
+   </Properties>
+   <File>Texts/en_US/TsoDST_BuildingTexts.sql</File>
+   <File>Texts/zh_Hans_CN/TsoDST_BuildingTexts.sql</File>
+  </UpdateText>
+  <ImportFiles id="SorinInGameActionsIconTextures">
+   <Properties>
+    <LoadOrder>99</LoadOrder>
+   </Properties>
+   <File>Textures/ICON_BUILDING_SORIN_GREAT_TREE_32.dds</File>
+   <File>Textures/ICON_BUILDING_SORIN_GREAT_TREE_38.dds</File>
+   <File>Textures/ICON_BUILDING_SORIN_GREAT_TREE_50.dds</File>
+   <File>Textures/ICON_BUILDING_SORIN_GREAT_TREE_64.dds</File>
+   <File>Textures/ICON_BUILDING_SORIN_GREAT_TREE_128.dds</File>
+   <File>Textures/ICON_BUILDING_SORIN_GREAT_TREE_256.dds</File>
+   <File>Textures/ICON_BUILDING_SORIN_GREAT_TREE_FOW_38.dds</File>
+  </ImportFiles>
+  <UpdateIcons id="SorinIcons">
+   <Properties>
+    <LoadOrder>100</LoadOrder>
+   </Properties>
+   <File>Icons/TsoDST_BuildingIcons.sql</File>
+  </UpdateIcons>
+  <UpdateArt id="SorinWonderArt">
+   <Properties>
+    <LoadOrder>100</LoadOrder>
+   </Properties>
+   <File>TSODSorinGiantTree.dep</File>
+  </UpdateArt>
+  <UpdateAudio id="SorinQuoteAudio">
+   <Properties>
+    <LoadOrder>100</LoadOrder>
+   </Properties>
+   <File>Platforms/Windows/Audio/TsoDSTBanks.ini</File>
+  </UpdateAudio>
+ </InGameActions>
+ <Files>
+  <File>Core/TsoDST_Buildings.sql</File>
+  <File>Icons/TsoDST_BuildingIcons.sql</File>
+  <File>Texts/en_US/TsoDST_BuildingTexts.sql</File>
+  <File>Texts/zh_Hans_CN/TsoDST_BuildingTexts.sql</File>
+  <File>Textures/ICON_BUILDING_SORIN_GREAT_TREE_32.dds</File>
+  <File>Textures/ICON_BUILDING_SORIN_GREAT_TREE_38.dds</File>
+  <File>Textures/ICON_BUILDING_SORIN_GREAT_TREE_50.dds</File>
+  <File>Textures/ICON_BUILDING_SORIN_GREAT_TREE_64.dds</File>
+  <File>Textures/ICON_BUILDING_SORIN_GREAT_TREE_128.dds</File>
+  <File>Textures/ICON_BUILDING_SORIN_GREAT_TREE_256.dds</File>
+  <File>Textures/ICON_BUILDING_SORIN_GREAT_TREE_FOW_38.dds</File>
+  <File>ArtDefs/Buildings.artdef</File>
+  <File>ArtDefs/WonderMovie.artdef</File>
+  <File>ArtDefs/StrategicView.artdef</File>
+  <File>Platforms/MacOS/BLPs/SHARED_DATA/TEXTURE_DiffuseTint_SORIN_TimberColor_null</File>
+  <File>Platforms/MacOS/BLPs/SHARED_DATA/TEXTURE_ProceduralNoiseTexture2D_0x304656c5</File>
+  <File>Platforms/MacOS/BLPs/TsoDST_SorinWonder.blp</File>
+  <File>Platforms/MacOS/BLPs/TsoDST_SorinStrategic.blp</File>
+  <File>Platforms/Windows/BLPs/SHARED_DATA/TEXTURE_DiffuseTint_SORIN_TimberColor_null</File>
+  <File>Platforms/Windows/BLPs/SHARED_DATA/TEXTURE_ProceduralNoiseTexture2D_0x304656c5</File>
+  <File>Platforms/Windows/BLPs/TsoDST_SorinWonder.blp</File>
+  <File>Platforms/Windows/BLPs/TsoDST_SorinStrategic.blp</File>
+  <File>TSODSorinGiantTree.dep</File>
+  <File>Platforms/MacOS/BLPs/SHARED_DATA/TEXTURE_DiffuseTint_SORIN_Color_null</File>
+  <File>Platforms/Windows/BLPs/SHARED_DATA/TEXTURE_DiffuseTint_SORIN_Color_null</File>
+  <File>Platforms/MacOS/BLPs/SHARED_DATA/TEXTURE_SORIN_FlatGlossR8</File>
+  <File>Platforms/Windows/BLPs/SHARED_DATA/TEXTURE_SORIN_FlatGlossR8</File>
+  <File>Platforms/MacOS/BLPs/SHARED_DATA/TEXTURE_Burn_BaseColor</File>
+  <File>Platforms/MacOS/BLPs/SHARED_DATA/TEXTURE_Burn_G</File>
+  <File>Platforms/Windows/BLPs/SHARED_DATA/TEXTURE_Burn_BaseColor</File>
+  <File>Platforms/Windows/BLPs/SHARED_DATA/TEXTURE_Burn_G</File>
+  <File>Platforms/Windows/Audio/TsoDSTBanks.ini</File>
+  <File>Platforms/Windows/Audio/TsoDST_Speech.bnk</File>
+  <File>Platforms/Windows/Audio/Chinese(PRC)/376955421.wem</File>
+  <File>Platforms/Windows/Audio/Chinese(Taiwan)/376955421.wem</File>
+  <File>Platforms/Windows/Audio/English(US)/376955421.wem</File>
+  <File>Platforms/Windows/Audio/French(France)/376955421.wem</File>
+  <File>Platforms/Windows/Audio/German/376955421.wem</File>
+  <File>Platforms/Windows/Audio/Italian/376955421.wem</File>
+  <File>Platforms/Windows/Audio/Japanese/376955421.wem</File>
+  <File>Platforms/Windows/Audio/Korean/376955421.wem</File>
+  <File>Platforms/Windows/Audio/Polish/376955421.wem</File>
+  <File>Platforms/Windows/Audio/Russian/376955421.wem</File>
+  <File>Platforms/Windows/Audio/Spanish(Spain)/376955421.wem</File>
+ </Files>
+</Mod>

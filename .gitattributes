@@ -1,0 +1,2 @@
+# Keep bytes exactly as written: the audio ini needs CR LF and the SDK tool files carry CR LF
+* -text

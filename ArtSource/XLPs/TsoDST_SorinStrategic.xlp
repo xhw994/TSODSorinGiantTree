@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<AssetObjects..XLP>
+	<m_Version>
+		<major>4</major>
+		<minor>0</minor>
+		<build>338</build>
+		<revision>243</revision>
+	</m_Version>
+	<m_ClassName text="StrategicView_Sprite"/>
+	<m_PackageName text="TsoDST_SorinStrategic"/>
+	<m_Entries>
+		<Element>
+			<m_EntryID text="Wonders_SorinGreatTree_Visible"/>
+			<m_ObjectName text="Wonders_SorinGreatTree_Visible"/>
+		</Element>
+		<Element>
+			<m_EntryID text="Wonders_SorinGreatTree_Revealed"/>
+			<m_ObjectName text="Wonders_SorinGreatTree_Revealed"/>
+		</Element>
+		<Element>
+			<m_EntryID text="Wonders_SorinGreatTree_UnderConstruction_Visible"/>
+			<m_ObjectName text="Wonders_SorinGreatTree_UnderConstruction_Visible"/>
+		</Element>
+		<Element>
+			<m_EntryID text="Wonders_SorinGreatTree_UnderConstruction_Revealed"/>
+			<m_ObjectName text="Wonders_SorinGreatTree_UnderConstruction_Revealed"/>
+		</Element>
+	</m_Entries>
+	<m_AllowedPlatforms>
+		<Element>WINDOWS</Element>
+		<Element>LINUX</Element>
+		<Element>MACOS</Element>
+	</m_AllowedPlatforms>
+</AssetObjects..XLP>

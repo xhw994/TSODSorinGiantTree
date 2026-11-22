@@ -1,0 +1,1454 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetObjects..AssetInstance>
+  <m_BehaviorData>
+    <m_behaviorDataSets>
+      <m_animationBindings>
+        <m_Bindings>
+          <Element>
+            <m_SlotName text="REVEAL_A" />
+            <m_AnimationName text="WON_Stonehenge_Wonder_Movie" />
+          </Element>
+        </m_Bindings>
+      </m_animationBindings>
+      <m_timelineBindings>
+        <m_Bindings>
+          <Element>
+            <m_SlotName text="REVEAL_A" />
+            <m_TimelineName text="REVEAL_A" />
+          </Element>
+        </m_Bindings>
+      </m_timelineBindings>
+      <m_timelines>
+        <m_Timelines>
+          <Element>
+            <m_Name text="REVEAL_A" />
+            <m_Description text="" />
+            <m_AnimationName text="WON_Stonehenge_Wonder_Movie" />
+            <m_fDuration>0.000000</m_fDuration>
+            <m_Triggers />
+          </Element>
+        </m_Timelines>
+      </m_timelines>
+      <m_attachmentPoints>
+        <m_Points />
+      </m_attachmentPoints>
+      <m_stateSet />
+    </m_behaviorDataSets>
+    <m_behaviorInstances />
+    <m_dsgName text="Standard_WonderMovie" />
+    <m_referenceGeometryNames />
+  </m_BehaviorData>
+  <m_GeometrySet>
+    <m_ModelInstances>
+      <Element>
+        <m_Name text="Stonehenge_Camera" />
+        <m_GeoName text="Stonehenge_Camera" />
+        <m_GroupStates />
+      </Element>
+      <Element>
+        <m_Name text="SORIN_GREAT_TREE" />
+        <m_GeoName text="SORIN_GREAT_TREE" />
+        <m_GroupStates>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="SORIN_Tree" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+                <Element class="AssetObjects..BoolValue">
+                  <m_bValue>true</m_bValue>
+                  <m_ParamName text="Visible" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="FOW/DefaultMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="FOWMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="BurnMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="DefaultSnowMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="SnowMaterial" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="tripo_material_c9c4434d-ecd8-488e-821b-6be978588c8e" />
+            <m_MeshName text="SUOLIN_GREAT_TREE" />
+            <m_StateName text="Worked" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="SORIN_Tree" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+                <Element class="AssetObjects..BoolValue">
+                  <m_bValue>true</m_bValue>
+                  <m_ParamName text="Visible" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="FOW/DefaultMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="FOWMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="BurnMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="DefaultSnowMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="SnowMaterial" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="tripo_material_c9c4434d-ecd8-488e-821b-6be978588c8e" />
+            <m_MeshName text="SUOLIN_GREAT_TREE" />
+            <m_StateName text="Unworked" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="SORIN_Tree" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+                <Element class="AssetObjects..BoolValue">
+                  <m_bValue>false</m_bValue>
+                  <m_ParamName text="Visible" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="FOW/DefaultMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="FOWMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="BurnMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="DefaultSnowMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="SnowMaterial" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="tripo_material_c9c4434d-ecd8-488e-821b-6be978588c8e" />
+            <m_MeshName text="SUOLIN_GREAT_TREE" />
+            <m_StateName text="Construction" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="SORIN_Tree" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+                <Element class="AssetObjects..BoolValue">
+                  <m_bValue>false</m_bValue>
+                  <m_ParamName text="Visible" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="FOW/DefaultMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="FOWMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="BurnMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="DefaultSnowMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="SnowMaterial" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="tripo_material_c9c4434d-ecd8-488e-821b-6be978588c8e" />
+            <m_MeshName text="SUOLIN_GREAT_TREE" />
+            <m_StateName text="Unbuilt" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="SORIN_Tree" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+                <Element class="AssetObjects..BoolValue">
+                  <m_bValue>true</m_bValue>
+                  <m_ParamName text="Visible" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="FOW/DefaultMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="FOWMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="DefaultBurnMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="BurnMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="DefaultSnowMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="SnowMaterial" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="tripo_material_c9c4434d-ecd8-488e-821b-6be978588c8e" />
+            <m_MeshName text="SUOLIN_GREAT_TREE" />
+            <m_StateName text="Ruined" />
+          </Element>
+        </m_GroupStates>
+      </Element>
+      <Element>
+        <m_Name text="SORIN_ConstructionTree" />
+        <m_GeoName text="SORIN_ConstructionTree" />
+        <m_GroupStates>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="SORIN_Tree" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+                <Element class="AssetObjects..BoolValue">
+                  <m_bValue>false</m_bValue>
+                  <m_ParamName text="Visible" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="FOW/DefaultMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="FOWMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="BurnMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="DefaultSnowMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="SnowMaterial" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="tripo_material_c9c4434d-ecd8-488e-821b-6be978588c8e" />
+            <m_MeshName text="SORIN_ConstructionTree" />
+            <m_StateName text="Worked" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="SORIN_Tree" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+                <Element class="AssetObjects..BoolValue">
+                  <m_bValue>false</m_bValue>
+                  <m_ParamName text="Visible" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="FOW/DefaultMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="FOWMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="BurnMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="DefaultSnowMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="SnowMaterial" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="tripo_material_c9c4434d-ecd8-488e-821b-6be978588c8e" />
+            <m_MeshName text="SORIN_ConstructionTree" />
+            <m_StateName text="Unworked" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="SORIN_Tree" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+                <Element class="AssetObjects..BoolValue">
+                  <m_bValue>true</m_bValue>
+                  <m_ParamName text="Visible" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="FOW/DefaultMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="FOWMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="BurnMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="DefaultSnowMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="SnowMaterial" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="tripo_material_c9c4434d-ecd8-488e-821b-6be978588c8e" />
+            <m_MeshName text="SORIN_ConstructionTree" />
+            <m_StateName text="Construction" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="SORIN_Tree" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+                <Element class="AssetObjects..BoolValue">
+                  <m_bValue>false</m_bValue>
+                  <m_ParamName text="Visible" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="FOW/DefaultMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="FOWMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="BurnMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="DefaultSnowMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="SnowMaterial" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="tripo_material_c9c4434d-ecd8-488e-821b-6be978588c8e" />
+            <m_MeshName text="SORIN_ConstructionTree" />
+            <m_StateName text="Unbuilt" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="SORIN_Tree" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+                <Element class="AssetObjects..BoolValue">
+                  <m_bValue>false</m_bValue>
+                  <m_ParamName text="Visible" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="FOW/DefaultMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="FOWMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="BurnMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="DefaultSnowMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="SnowMaterial" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="tripo_material_c9c4434d-ecd8-488e-821b-6be978588c8e" />
+            <m_MeshName text="SORIN_ConstructionTree" />
+            <m_StateName text="Ruined" />
+          </Element>
+        </m_GroupStates>
+      </Element>
+      <Element>
+        <m_Name text="Cube" />
+        <m_GeoName text="Cube" />
+        <m_GroupStates>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="SORIN_Timber" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+                <Element class="AssetObjects..BoolValue">
+                  <m_bValue>false</m_bValue>
+                  <m_ParamName text="Visible" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="FOW/DefaultMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="FOWMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="BurnMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="DefaultSnowMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="SnowMaterial" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="SORIN_Timber" />
+            <m_MeshName text="Cube" />
+            <m_StateName text="Worked" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="SORIN_Timber" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+                <Element class="AssetObjects..BoolValue">
+                  <m_bValue>false</m_bValue>
+                  <m_ParamName text="Visible" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="FOW/DefaultMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="FOWMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="BurnMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="DefaultSnowMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="SnowMaterial" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="SORIN_Timber" />
+            <m_MeshName text="Cube" />
+            <m_StateName text="Unworked" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="SORIN_Timber" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+                <Element class="AssetObjects..BoolValue">
+                  <m_bValue>true</m_bValue>
+                  <m_ParamName text="Visible" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="FOW/DefaultMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="FOWMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="BurnMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="DefaultSnowMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="SnowMaterial" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="SORIN_Timber" />
+            <m_MeshName text="Cube" />
+            <m_StateName text="Construction" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="SORIN_Timber" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+                <Element class="AssetObjects..BoolValue">
+                  <m_bValue>false</m_bValue>
+                  <m_ParamName text="Visible" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="FOW/DefaultMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="FOWMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="BurnMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="DefaultSnowMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="SnowMaterial" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="SORIN_Timber" />
+            <m_MeshName text="Cube" />
+            <m_StateName text="Unbuilt" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="SORIN_Timber" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+                <Element class="AssetObjects..BoolValue">
+                  <m_bValue>false</m_bValue>
+                  <m_ParamName text="Visible" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="FOW/DefaultMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="FOWMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="BurnMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="DefaultSnowMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="SnowMaterial" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="SORIN_Timber" />
+            <m_MeshName text="Cube" />
+            <m_StateName text="Ruined" />
+          </Element>
+        </m_GroupStates>
+      </Element>
+      <Element>
+        <m_Name text="Cube.001" />
+        <m_GeoName text="Cube.001" />
+        <m_GroupStates>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="SORIN_Timber" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+                <Element class="AssetObjects..BoolValue">
+                  <m_bValue>false</m_bValue>
+                  <m_ParamName text="Visible" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="FOW/DefaultMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="FOWMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="BurnMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="DefaultSnowMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="SnowMaterial" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="SORIN_Timber" />
+            <m_MeshName text="Cube.001" />
+            <m_StateName text="Worked" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="SORIN_Timber" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+                <Element class="AssetObjects..BoolValue">
+                  <m_bValue>false</m_bValue>
+                  <m_ParamName text="Visible" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="FOW/DefaultMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="FOWMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="BurnMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="DefaultSnowMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="SnowMaterial" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="SORIN_Timber" />
+            <m_MeshName text="Cube.001" />
+            <m_StateName text="Unworked" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="SORIN_Timber" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+                <Element class="AssetObjects..BoolValue">
+                  <m_bValue>true</m_bValue>
+                  <m_ParamName text="Visible" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="FOW/DefaultMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="FOWMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="BurnMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="DefaultSnowMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="SnowMaterial" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="SORIN_Timber" />
+            <m_MeshName text="Cube.001" />
+            <m_StateName text="Construction" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="SORIN_Timber" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+                <Element class="AssetObjects..BoolValue">
+                  <m_bValue>false</m_bValue>
+                  <m_ParamName text="Visible" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="FOW/DefaultMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="FOWMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="BurnMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="DefaultSnowMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="SnowMaterial" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="SORIN_Timber" />
+            <m_MeshName text="Cube.001" />
+            <m_StateName text="Unbuilt" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="SORIN_Timber" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+                <Element class="AssetObjects..BoolValue">
+                  <m_bValue>false</m_bValue>
+                  <m_ParamName text="Visible" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="FOW/DefaultMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="FOWMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="BurnMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="DefaultSnowMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="SnowMaterial" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="SORIN_Timber" />
+            <m_MeshName text="Cube.001" />
+            <m_StateName text="Ruined" />
+          </Element>
+        </m_GroupStates>
+      </Element>
+      <Element>
+        <m_Name text="Cube.002" />
+        <m_GeoName text="Cube.002" />
+        <m_GroupStates>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="SORIN_Timber" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+                <Element class="AssetObjects..BoolValue">
+                  <m_bValue>false</m_bValue>
+                  <m_ParamName text="Visible" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="FOW/DefaultMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="FOWMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="BurnMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="DefaultSnowMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="SnowMaterial" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="SORIN_Timber" />
+            <m_MeshName text="Cube.002" />
+            <m_StateName text="Worked" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="SORIN_Timber" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+                <Element class="AssetObjects..BoolValue">
+                  <m_bValue>false</m_bValue>
+                  <m_ParamName text="Visible" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="FOW/DefaultMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="FOWMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="BurnMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="DefaultSnowMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="SnowMaterial" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="SORIN_Timber" />
+            <m_MeshName text="Cube.002" />
+            <m_StateName text="Unworked" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="SORIN_Timber" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+                <Element class="AssetObjects..BoolValue">
+                  <m_bValue>true</m_bValue>
+                  <m_ParamName text="Visible" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="FOW/DefaultMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="FOWMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="BurnMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="DefaultSnowMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="SnowMaterial" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="SORIN_Timber" />
+            <m_MeshName text="Cube.002" />
+            <m_StateName text="Construction" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="SORIN_Timber" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+                <Element class="AssetObjects..BoolValue">
+                  <m_bValue>false</m_bValue>
+                  <m_ParamName text="Visible" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="FOW/DefaultMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="FOWMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="BurnMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="DefaultSnowMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="SnowMaterial" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="SORIN_Timber" />
+            <m_MeshName text="Cube.002" />
+            <m_StateName text="Unbuilt" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="SORIN_Timber" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+                <Element class="AssetObjects..BoolValue">
+                  <m_bValue>false</m_bValue>
+                  <m_ParamName text="Visible" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="FOW/DefaultMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="FOWMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="BurnMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="DefaultSnowMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="SnowMaterial" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="SORIN_Timber" />
+            <m_MeshName text="Cube.002" />
+            <m_StateName text="Ruined" />
+          </Element>
+        </m_GroupStates>
+      </Element>
+      <Element>
+        <m_Name text="Cube.003" />
+        <m_GeoName text="Cube.003" />
+        <m_GroupStates>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="SORIN_Timber" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+                <Element class="AssetObjects..BoolValue">
+                  <m_bValue>false</m_bValue>
+                  <m_ParamName text="Visible" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="FOW/DefaultMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="FOWMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="BurnMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="DefaultSnowMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="SnowMaterial" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="SORIN_Timber" />
+            <m_MeshName text="Cube.003" />
+            <m_StateName text="Worked" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="SORIN_Timber" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+                <Element class="AssetObjects..BoolValue">
+                  <m_bValue>false</m_bValue>
+                  <m_ParamName text="Visible" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="FOW/DefaultMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="FOWMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="BurnMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="DefaultSnowMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="SnowMaterial" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="SORIN_Timber" />
+            <m_MeshName text="Cube.003" />
+            <m_StateName text="Unworked" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="SORIN_Timber" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+                <Element class="AssetObjects..BoolValue">
+                  <m_bValue>true</m_bValue>
+                  <m_ParamName text="Visible" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="FOW/DefaultMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="FOWMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="BurnMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="DefaultSnowMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="SnowMaterial" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="SORIN_Timber" />
+            <m_MeshName text="Cube.003" />
+            <m_StateName text="Construction" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="SORIN_Timber" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+                <Element class="AssetObjects..BoolValue">
+                  <m_bValue>false</m_bValue>
+                  <m_ParamName text="Visible" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="FOW/DefaultMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="FOWMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="BurnMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="DefaultSnowMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="SnowMaterial" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="SORIN_Timber" />
+            <m_MeshName text="Cube.003" />
+            <m_StateName text="Unbuilt" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="SORIN_Timber" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+                <Element class="AssetObjects..BoolValue">
+                  <m_bValue>false</m_bValue>
+                  <m_ParamName text="Visible" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="FOW/DefaultMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="FOWMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="BurnMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="DefaultSnowMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="SnowMaterial" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="SORIN_Timber" />
+            <m_MeshName text="Cube.003" />
+            <m_StateName text="Ruined" />
+          </Element>
+        </m_GroupStates>
+      </Element>
+      <Element>
+        <m_Name text="Cube.004" />
+        <m_GeoName text="Cube.004" />
+        <m_GroupStates>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="SORIN_Timber" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+                <Element class="AssetObjects..BoolValue">
+                  <m_bValue>false</m_bValue>
+                  <m_ParamName text="Visible" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="FOW/DefaultMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="FOWMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="BurnMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="DefaultSnowMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="SnowMaterial" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="SORIN_Timber" />
+            <m_MeshName text="Cube.004" />
+            <m_StateName text="Worked" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="SORIN_Timber" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+                <Element class="AssetObjects..BoolValue">
+                  <m_bValue>false</m_bValue>
+                  <m_ParamName text="Visible" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="FOW/DefaultMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="FOWMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="BurnMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="DefaultSnowMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="SnowMaterial" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="SORIN_Timber" />
+            <m_MeshName text="Cube.004" />
+            <m_StateName text="Unworked" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="SORIN_Timber" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+                <Element class="AssetObjects..BoolValue">
+                  <m_bValue>true</m_bValue>
+                  <m_ParamName text="Visible" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="FOW/DefaultMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="FOWMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="BurnMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="DefaultSnowMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="SnowMaterial" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="SORIN_Timber" />
+            <m_MeshName text="Cube.004" />
+            <m_StateName text="Construction" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="SORIN_Timber" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+                <Element class="AssetObjects..BoolValue">
+                  <m_bValue>false</m_bValue>
+                  <m_ParamName text="Visible" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="FOW/DefaultMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="FOWMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="BurnMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="DefaultSnowMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="SnowMaterial" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="SORIN_Timber" />
+            <m_MeshName text="Cube.004" />
+            <m_StateName text="Unbuilt" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="SORIN_Timber" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+                <Element class="AssetObjects..BoolValue">
+                  <m_bValue>false</m_bValue>
+                  <m_ParamName text="Visible" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="FOW/DefaultMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="FOWMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="BurnMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="DefaultSnowMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="SnowMaterial" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="SORIN_Timber" />
+            <m_MeshName text="Cube.004" />
+            <m_StateName text="Ruined" />
+          </Element>
+        </m_GroupStates>
+      </Element>
+      <Element>
+        <m_Name text="Cube.005" />
+        <m_GeoName text="Cube.005" />
+        <m_GroupStates>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="SORIN_Timber" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+                <Element class="AssetObjects..BoolValue">
+                  <m_bValue>false</m_bValue>
+                  <m_ParamName text="Visible" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="FOW/DefaultMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="FOWMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="BurnMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="DefaultSnowMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="SnowMaterial" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="SORIN_Timber" />
+            <m_MeshName text="Cube.005" />
+            <m_StateName text="Worked" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="SORIN_Timber" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+                <Element class="AssetObjects..BoolValue">
+                  <m_bValue>false</m_bValue>
+                  <m_ParamName text="Visible" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="FOW/DefaultMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="FOWMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="BurnMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="DefaultSnowMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="SnowMaterial" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="SORIN_Timber" />
+            <m_MeshName text="Cube.005" />
+            <m_StateName text="Unworked" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="SORIN_Timber" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+                <Element class="AssetObjects..BoolValue">
+                  <m_bValue>true</m_bValue>
+                  <m_ParamName text="Visible" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="FOW/DefaultMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="FOWMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="BurnMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="DefaultSnowMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="SnowMaterial" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="SORIN_Timber" />
+            <m_MeshName text="Cube.005" />
+            <m_StateName text="Construction" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="SORIN_Timber" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+                <Element class="AssetObjects..BoolValue">
+                  <m_bValue>false</m_bValue>
+                  <m_ParamName text="Visible" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="FOW/DefaultMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="FOWMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="BurnMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="DefaultSnowMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="SnowMaterial" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="SORIN_Timber" />
+            <m_MeshName text="Cube.005" />
+            <m_StateName text="Unbuilt" />
+          </Element>
+          <Element>
+            <m_Values>
+              <m_Values>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="SORIN_Timber" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="Material" />
+                </Element>
+                <Element class="AssetObjects..BoolValue">
+                  <m_bValue>false</m_bValue>
+                  <m_ParamName text="Visible" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="FOW/DefaultMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="FOWMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="BurnMaterial" />
+                </Element>
+                <Element class="AssetObjects..ObjectValue">
+                  <m_ObjectName text="DefaultSnowMaterial" />
+                  <m_eObjectType>MATERIAL</m_eObjectType>
+                  <m_ParamName text="SnowMaterial" />
+                </Element>
+              </m_Values>
+            </m_Values>
+            <m_GroupName text="SORIN_Timber" />
+            <m_MeshName text="Cube.005" />
+            <m_StateName text="Ruined" />
+          </Element>
+        </m_GroupStates>
+      </Element>
+    </m_ModelInstances>
+  </m_GeometrySet>
+  <m_CookParams>
+    <m_Values />
+  </m_CookParams>
+  <m_Version>
+    <major>1</major>
+    <minor>0</minor>
+    <build>0</build>
+    <revision>0</revision>
+  </m_Version>
+  <m_ParticleEffects />
+  <m_Geometries>
+    <Element text="SORIN_GREAT_TREE" />
+    <Element text="SORIN_ConstructionTree" />
+    <Element text="Cube" />
+    <Element text="Cube.001" />
+    <Element text="Cube.002" />
+    <Element text="Cube.003" />
+    <Element text="Cube.004" />
+    <Element text="Cube.005" />
+    <Element text="Stonehenge_Camera" />
+  </m_Geometries>
+  <m_Animations>
+    <Element text="WON_Stonehenge_Wonder_Movie" />
+  </m_Animations>
+  <m_Materials>
+    <Element text="SORIN_Tree" />
+    <Element text="SORIN_Timber" />
+  </m_Materials>
+  <m_ClassName text="WonderMovie" />
+  <m_DataFiles />
+  <m_Name text="TsoDST_SorinWonder" />
+  <m_Description text="Sorin Giant Tree with Stonehenge camera track" />
+  <m_Tags>
+    <Element text="WonderMovie" />
+  </m_Tags>
+  <m_Groups />
+</AssetObjects..AssetInstance>
