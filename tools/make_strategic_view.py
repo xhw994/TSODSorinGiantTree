@@ -17,7 +17,7 @@ import cv2
 import numpy as np
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SRC = os.path.join(ROOT, '.sorin-build', 'strategic-view', 'src')
+SRC = os.path.join(ROOT, 'SourceArt', 'StrategicView')
 OUT = os.path.join(ROOT, '.sorin-build', 'strategic-view', 'out')
 TEX = os.path.join(ROOT, 'ArtSource', 'Textures')
 VANILLA = r"D:\Games\Steam\steamapps\common\Sid Meier's Civilization VI SDK Assets\Civ6\pantry\Textures"
