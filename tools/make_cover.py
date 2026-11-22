@@ -22,7 +22,7 @@ GOLD = (228, 182, 78)
 
 TREE_WIDTH, TREE_BOTTOM = 880, 668   # the grass base ends just above the plate
 
-TOP_TITLE = 'The Sword of Dawn'
+TOP_TITLE = 'Sword of Dawnbreaker'
 TOP_TITLE_FONT = r'C:\Windows\Fonts\segoeuil.ttf'
 TOP_TITLE_SIZE = 32
 TOP_TITLE_TRACK = 0.50

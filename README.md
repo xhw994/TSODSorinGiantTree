@@ -1,6 +1,6 @@
 # Sorin Giant Tree (索林巨树) — Civilization VI Mod
 
-> A fan-made Civilization VI mod that adds the **Sorin Giant Tree** from the Chinese web novel *Sword of Dawn (黎明之剑)* as a standalone world wonder.
+> A fan-made Civilization VI mod that adds the **Sorin Giant Tree** from the Chinese web novel *Sword of Dawnbreaker (黎明之剑)* as a standalone world wonder.
 
 ---
 
@@ -8,7 +8,7 @@
 
 In the novel, Beltira becomes part of an immense tree whose roots radiate life force across the Sorin region. [Chapter 712, “Plants”](https://www.webnovel.com/ja/book/11022737906234605/94575754309851060)
 
-The wonder works independently of the other mods in the [Sword of Dawn series](https://steamcommunity.com/workshop/filedetails/?id=3830009835).
+The wonder works independently of the other mods in the [Sword of Dawnbreaker series](https://steamcommunity.com/workshop/filedetails/?id=3830009835).
 
 ---
 
@@ -28,7 +28,7 @@ The wonder works independently of the other mods in the [Sword of Dawn series](h
 ## Installation
 
 1. Copy the folder containing `TSODSorinGiantTree.modinfo` to the Civilization VI `Mods` folder. On Windows, use `%USERPROFILE%\Documents\My Games\Sid Meier's Civilization VI\Mods\`.
-2. Enable **[The Sword of Dawn (TSOD)] Sorin Giant Tree Wonder** under **Additional Content** and start a new game.
+2. Enable **[Sword of Dawnbreaker (TSOD)] Sorin Giant Tree Wonder** under **Additional Content** and start a new game.
 
 The development build has been tested with **Gathering Storm**. Other rulesets remain unverified. In-game text is available in English and Simplified Chinese.
 
@@ -38,7 +38,7 @@ The development build has been tested with **Gathering Storm**. Other rulesets r
 
 | Contribution | Source |
 |---|---|
-| Source material | Yuan Tong (远瞳), author of *Sword of Dawn* |
+| Source material | Yuan Tong (远瞳), author of *Sword of Dawnbreaker* |
 | Tree model and icon | Tripo model, rendered and prepared in Blender |
 | Completion camera and strategic-view art | Firaxis Games / 2K |
 

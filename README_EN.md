@@ -1,6 +1,6 @@
 [h1]↑ Please give this mod a thumbs up if you enjoy it. It means a lot![/h1]
-[b]This mod adds the Sorin Giant Tree from the web novel Sword of Dawn (黎明之剑) as a standalone world wonder.[/b]
-[url=https://steamcommunity.com/workshop/filedetails/?id=3830009835]Sword of Dawn series collection[/url]
+[b]This mod adds the Sorin Giant Tree from the web novel Sword of Dawnbreaker (黎明之剑) as a standalone world wonder.[/b]
+[url=https://steamcommunity.com/workshop/filedetails/?id=3830009835]Sword of Dawnbreaker series collection[/url]
 
 [hr][/hr]
 [code]
@@ -19,4 +19,4 @@ Works on its own. Supports English and Simplified Chinese.
 If you find an issue, please include your mod list, Database.log, and Modding.log.
 
 [h1]Credits[/h1]
-Source material: Sword of Dawn, by Yuan Tong (远瞳). Tree model generated with Tripo; assets rendered in Blender.
+Source material: Sword of Dawnbreaker, by Yuan Tong (远瞳). Tree model generated with Tripo; assets rendered in Blender.
