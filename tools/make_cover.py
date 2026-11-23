@@ -22,7 +22,7 @@ GOLD = (228, 182, 78)
 
 TREE_WIDTH, TREE_BOTTOM = 880, 668   # the grass base ends just above the plate
 
-TOP_TITLE = 'Sword of Dawnbreaker'
+TOP_TITLE = ''   # the plate carries the series name; set a string to bring the small top line back
 TOP_TITLE_FONT = r'C:\Windows\Fonts\segoeuil.ttf'
 TOP_TITLE_SIZE = 32
 TOP_TITLE_TRACK = 0.50
@@ -35,10 +35,11 @@ GLOW_SPREAD, GLOW_BLUR, GLOW_ALPHA = 5, 7, 0.50
 SHADOW_ANGLE, SHADOW_DIST, SHADOW_BLUR, SHADOW_ALPHA = 30, 5, 19, 0.50
 
 TEXT_CN = '黎明之剑：索林巨树'
-TEXT_EN = 'TSOD: Sorin Giant Tree'
+TEXT_EN = 'Sword of Dawnbreaker: Sorin Giant Tree'
 FONT_CN = r'C:\Windows\Fonts\simkai.ttf'
 FONT_EN = r'C:\Windows\Fonts\Candara.ttf'
 SIZE_CN, SIZE_EN = 76, 64
+EN_MAX_WIDTH = 820   # the English line shrinks until it fits inside the plate
 MID_CN, MID_EN = 762, 906
 TRACK_CN, TRACK_EN = 0.06, 0.02
 
@@ -129,11 +130,18 @@ def main():
         raise SystemExit('tree art not found; pass --art')
     img = draw_plate(background(a.art))
     d = ImageDraw.Draw(img)
-    draw_tracked(d, W // 2, None, TOP_TITLE, ImageFont.truetype(TOP_TITLE_FONT, TOP_TITLE_SIZE),
-                 TOP_TITLE_TRACK, fill=(255, 255, 255), stroke=0, top_y=TOP_TITLE_TOP)
+    if TOP_TITLE:
+        draw_tracked(d, W // 2, None, TOP_TITLE, ImageFont.truetype(TOP_TITLE_FONT, TOP_TITLE_SIZE),
+                     TOP_TITLE_TRACK, fill=(255, 255, 255), stroke=0, top_y=TOP_TITLE_TOP)
     cx = (PLATE_BOX[0] + PLATE_BOX[2]) // 2
     draw_tracked(d, cx, MID_CN, a.cn, ImageFont.truetype(FONT_CN, SIZE_CN), TRACK_CN)
-    draw_tracked(d, cx, MID_EN, a.en, ImageFont.truetype(FONT_EN, SIZE_EN), TRACK_EN)
+    size = SIZE_EN
+    while size > 20:
+        font = ImageFont.truetype(FONT_EN, size)
+        if d.textlength(a.en, font=font) * (1 + TRACK_EN) <= EN_MAX_WIDTH:
+            break
+        size -= 1
+    draw_tracked(d, cx, MID_EN, a.en, font, TRACK_EN)
     os.makedirs(os.path.dirname(os.path.abspath(a.out)), exist_ok=True)
     img.save(a.out, 'JPEG', quality=92, subsampling=0)
     print('wrote %s (%d KB)' % (os.path.abspath(a.out), os.path.getsize(a.out) // 1024))
