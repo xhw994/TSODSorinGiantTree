@@ -19,7 +19,7 @@ The wonder works independently of the other mods in the [Sword of Dawnbreaker se
 | Unlock | Mysticism |
 | Base cost | 290 Production |
 | Placement | Flat Grassland or Plains |
-| Food | Woods tiles in the city containing the wonder yield **+2 Food** |
+| Food | Woods tiles in the city containing the wonder yield **+4 Food** |
 | Appeal | In your cities, each Woods tile grants adjacent tiles **+1 additional Appeal** |
 | Healing | The wonder owner's units within two tiles of the tree gain **+20 healing per turn** |
 

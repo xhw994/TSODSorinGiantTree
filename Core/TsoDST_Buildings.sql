@@ -29,7 +29,7 @@ INSERT INTO Modifiers (ModifierId, ModifierType) VALUES
 INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES
  ('SORIN_HOST_CITY_FOREST_FOOD','ModifierId','SORIN_FOREST_FOOD'),
  ('SORIN_FOREST_FOOD','YieldType','YIELD_FOOD'),
- ('SORIN_FOREST_FOOD','Amount',2),
+ ('SORIN_FOREST_FOOD','Amount',4),
  ('SORIN_UNIT_HEAL','Amount',20),
  ('SORIN_UNIT_HEAL','Type','ALL'),
  ('SORIN_FOREST_APPEAL','FeatureType','FEATURE_FOREST'),
