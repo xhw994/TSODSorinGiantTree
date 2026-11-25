@@ -28,7 +28,7 @@ The wonder works independently of the other mods in the [Sword of Dawnbreaker se
 ## Installation
 
 1. Copy the folder containing `TSODSorinGiantTree.modinfo` to the Civilization VI `Mods` folder. On Windows, use `%USERPROFILE%\Documents\My Games\Sid Meier's Civilization VI\Mods\`.
-2. Enable **[Sword of Dawnbreaker] Sorin Giant Tree Wonder** under **Additional Content** and start a new game.
+2. Enable **[Sword of Dawnbreaker (SoD)] Sorin Giant Tree Wonder** under **Additional Content** and start a new game.
 
 The development build has been tested with **Gathering Storm**. Other rulesets remain unverified. In-game text is available in English and Simplified Chinese.
 

@@ -22,7 +22,7 @@ GOLD = (228, 182, 78)
 
 TREE_WIDTH, TREE_BOTTOM = 880, 668   # the grass base ends just above the plate
 
-TOP_TITLE = ''   # the plate carries the series name; set a string to bring the small top line back
+TOP_TITLE = 'Sword of Dawnbreaker'
 TOP_TITLE_FONT = r'C:\Windows\Fonts\segoeuil.ttf'
 TOP_TITLE_SIZE = 32
 TOP_TITLE_TRACK = 0.50
@@ -35,7 +35,7 @@ GLOW_SPREAD, GLOW_BLUR, GLOW_ALPHA = 5, 7, 0.50
 SHADOW_ANGLE, SHADOW_DIST, SHADOW_BLUR, SHADOW_ALPHA = 30, 5, 19, 0.50
 
 TEXT_CN = '黎明之剑：索林巨树'
-TEXT_EN = 'Sword of Dawnbreaker: Sorin Giant Tree'
+TEXT_EN = 'SoD: Sorin Giant Tree'
 FONT_CN = r'C:\Windows\Fonts\simkai.ttf'
 FONT_EN = r'C:\Windows\Fonts\Candara.ttf'
 SIZE_CN, SIZE_EN = 76, 64
