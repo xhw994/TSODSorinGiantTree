@@ -1,6 +1,6 @@
 import bpy, os
 from pathlib import Path
-root=Path(__file__).resolve().parent
+root=Path(__file__).resolve().parents[1]
 src=root.parent/'Civ6 modding'/'黎明之剑-素材'/'索林巨树'/'索林巨树-50k-2K.glb'
 out=root/'SourceArt'
 out.mkdir(exist_ok=True)

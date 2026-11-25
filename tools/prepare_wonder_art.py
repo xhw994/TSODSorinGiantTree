@@ -5,7 +5,7 @@ import bpy
 from mathutils import Vector
 
 
-root = Path(__file__).resolve().parent
+root = Path(__file__).resolve().parents[1]
 source_art = root / 'SourceArt'
 source = root.parent / 'Civ6 modding' / '黎明之剑-素材' / '索林巨树' / '索林巨树-50k-2K.glb'
 

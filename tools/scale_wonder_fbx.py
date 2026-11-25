@@ -6,7 +6,7 @@ import bpy
 from mathutils import Matrix, Vector
 
 
-source = Path(__file__).resolve().parent / 'SourceArt'
+source = Path(__file__).resolve().parents[1] / 'SourceArt'
 output = Path(sys.argv[sys.argv.index('--') + 1]).resolve()
 output.mkdir(parents=True, exist_ok=True)
 remove_turf = '--no-turf' in sys.argv[sys.argv.index('--') + 2:]
