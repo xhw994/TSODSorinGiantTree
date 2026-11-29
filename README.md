@@ -20,7 +20,7 @@ The wonder works independently of the other mods in the [Sword of Dawnbreaker se
 | Base cost | 290 Production |
 | Placement | Flat Grassland or Plains |
 | Food | Woods tiles in the city containing the wonder yield **+4 Food** |
-| Late-game Science | After researching **Chemistry**, those Woods tiles also yield **+2 Science** |
+| Late-game Science | After researching **Computers**, those Woods tiles also yield **+2 Science** |
 | Appeal | In your cities, each Woods tile grants adjacent tiles **+1 additional Appeal** |
 | Healing | The wonder owner's units within two tiles of the tree gain **+20 healing per turn** |
 
@@ -32,6 +32,8 @@ The wonder works independently of the other mods in the [Sword of Dawnbreaker se
 2. Enable **[Sword of Dawnbreaker (SoD)] Sorin Giant Tree Wonder** under **Additional Content** and start a new game.
 
 The development build has been tested with **Gathering Storm**. Other rulesets remain unverified. In-game text is available in English and Simplified Chinese.
+
+Updating an existing game: a Sorin Giant Tree already built in a save does not gain the late-game Science; only one built after the update has it.
 
 ---
 

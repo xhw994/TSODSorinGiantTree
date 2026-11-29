@@ -9,7 +9,7 @@ Unlocked at Mysticism. Base cost: 290 Production.
 Must be built on flat Grassland or Plains.
 
 Woods tiles in the city containing the wonder yield +4 Food.
-After researching Chemistry, those tiles also yield +2 Science.
+After researching Computers, those tiles also yield +2 Science.
 In your cities, Woods grant an additional +1 Appeal to adjacent tiles.
 The wonder owner's units within two tiles of the Great Tree gain +20 healing per turn.
 [/code]
@@ -17,6 +17,7 @@ The wonder owner's units within two tiles of the Great Tree gain +20 healing per
 [hr][/hr]
 [h1]Development Build and Compatibility[/h1]
 Works on its own. Supports English and Simplified Chinese.
+A Sorin Giant Tree already built in an existing save does not gain the new effect; only one built after the update has it.
 If you find an issue, please include your mod list, Database.log, and Modding.log.
 
 [h1]Credits[/h1]

@@ -18,8 +18,8 @@
    <zh_Hans_CN>新世界奇观——来自《黎明之剑》的索林巨树。</zh_Hans_CN>
   </Text>
   <Text id="LOC_SORIN_MOD_DESCRIPTION">
-   <en_US>Adds Sorin Giant Tree as a standalone world wonder. Woods yield extra Food in its city, plus Science after Chemistry, and raise the Appeal of adjacent tiles across your empire. The tree heals nearby friendly units.</en_US>
-   <zh_Hans_CN>添加独立世界奇观索林巨树。巨树所在城市的树林增加食物，研究化学后还增加科技值，己方城市的树林提高相邻单元格的魅力，巨树为附近的己方单位恢复生命值。</zh_Hans_CN>
+   <en_US>Adds Sorin Giant Tree as a standalone world wonder. Woods yield extra Food in its city, plus Science after Computers, and raise the Appeal of adjacent tiles across your empire. The tree heals nearby friendly units.</en_US>
+   <zh_Hans_CN>添加独立世界奇观索林巨树。巨树所在城市的树林增加食物，研究电脑后还增加科技值，己方城市的树林提高相邻单元格的魅力，巨树为附近的己方单位恢复生命值。</zh_Hans_CN>
   </Text>
  </LocalizedText>
  <FrontEndActions>
