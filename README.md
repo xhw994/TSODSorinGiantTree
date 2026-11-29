@@ -20,6 +20,7 @@ The wonder works independently of the other mods in the [Sword of Dawnbreaker se
 | Base cost | 290 Production |
 | Placement | Flat Grassland or Plains |
 | Food | Woods tiles in the city containing the wonder yield **+4 Food** |
+| Late-game Science | After researching **Chemistry**, those Woods tiles also yield **+2 Science** |
 | Appeal | In your cities, each Woods tile grants adjacent tiles **+1 additional Appeal** |
 | Healing | The wonder owner's units within two tiles of the tree gain **+20 healing per turn** |
 
