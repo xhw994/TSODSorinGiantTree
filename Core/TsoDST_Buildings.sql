@@ -62,7 +62,7 @@ INSERT INTO Modifiers (ModifierId, ModifierType, SubjectRequirementSetId) VALUES
 INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES
  ('SORIN_HOST_CITY_FOREST_SCIENCE','ModifierId','SORIN_FOREST_SCIENCE'),
  ('SORIN_FOREST_SCIENCE','YieldType','YIELD_SCIENCE'),
- ('SORIN_FOREST_SCIENCE','Amount',2);
+ ('SORIN_FOREST_SCIENCE','Amount',6);
 INSERT INTO RequirementSets (RequirementSetId, RequirementSetType) VALUES
  ('SORIN_PLOT_HAS_FOREST_AND_COMPUTERS','REQUIREMENTSET_TEST_ALL');
 INSERT INTO RequirementSetRequirements (RequirementSetId, RequirementId) VALUES

@@ -9,7 +9,7 @@ Unlocked at Mysticism. Base cost: 290 Production.
 Must be built on flat Grassland or Plains.
 
 Woods tiles in the city containing the wonder yield +4 Food.
-After researching Computers, those tiles also yield +2 Science.
+After researching Computers, those tiles also yield +6 Science.
 In your cities, Woods grant an additional +1 Appeal to adjacent tiles.
 The wonder owner's units within two tiles of the Great Tree gain +20 healing per turn.
 [/code]
