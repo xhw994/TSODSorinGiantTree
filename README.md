@@ -1,3 +1,5 @@
+已迁到 tsod-civ6-series：https://github.com/xhw994/tsod-civ6-series
+
 # Sorin Giant Tree (索林巨树) — Civilization VI Mod
 
 > A fan-made Civilization VI mod that adds the **Sorin Giant Tree** from the Chinese web novel *Sword of Dawnbreaker (黎明之剑)* as a standalone world wonder.
